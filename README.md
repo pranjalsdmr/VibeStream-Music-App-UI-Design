@@ -10,3 +10,15 @@ https://www.figma.com/design/oAtEXzuVDqs8nd8M9VSUZF/My-App?node-id=0-1&m=dev&t=J
 
 ##VibeStream Music App UI Design - Prototype Mode
 https://www.figma.com/proto/oAtEXzuVDqs8nd8M9VSUZF/My-App?node-id=0-1&t=JoIpfTks4GUPDpuF-1
+
+
+✨ Key Features:
+User-friendly onboarding experience
+Secure login & sign-up flow
+Personalized home screen with recommendations
+Smart search and browsing options
+Interactive music player interface
+🎯 Tools Used:
+Figma (UI Design & Prototyping)
+
+This project showcases my skills in mobile app design, interaction design, and creating visually consistent user interfaces.
